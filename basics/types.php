@@ -11,6 +11,8 @@ $test8 = False;
 $test9 = [1,2,3];
 $test10 = [4,5,6];
 $test11 = null; 
+
+// Variable null
 $test12 = null; 
 
 // var_dump($test1,$test2,$test3,$test4,$test5,$test6,$test7,$test8,$test9,$test10);
