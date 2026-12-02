@@ -5,7 +5,7 @@ declare(strict_types=1);
 const TAUX = 0.35;
 const PLAFOND = 7004;
 
-$salaire = readline("Quel est votre salaire de base ?");
+$salaire = (int)readline("Quel est votre salaire de base ?");
 $cotisation =  $salaire * TAUX;
 
 if ($cotisation > PLAFOND) {
