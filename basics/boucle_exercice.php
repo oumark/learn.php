@@ -1,6 +1,11 @@
 <?php
- $chiffre = null ;
- while ($chiffre !== 10 ) {
-     $chiffre = (int)readline("Entrez une heure  : ");
- }
- echo "Bravo vous avez gagné !"; 
+//  $chiffre = null ;
+//  while ($chiffre !== 10 ) {
+//      $chiffre = (int)readline("Entrez une heure  : ");
+//      break;
+//  }
+//  echo "Bravo vous avez gagné !"; 
+ 
+for ($i= 0; $i < 10; $i++) {
+    echo "- $i \n";
+}
