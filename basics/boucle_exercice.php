@@ -11,15 +11,25 @@
 // } ;
 
 
-$notes = [10, 12, 15, 18, 20, 5, 8, 9, 11, 14];
-$eleves = [
-    'cm1' => ['Jean','abdel'],
-    'cm2' => ['Sophie','marie']
-];
-foreach ($eleves as $classe => $listeEleves) {
-    echo "la Classe : $classe\n";
-    foreach ($listeEleves as $eleve) {
-        echo "- $eleve\n";
-    }
+// $notes = [10, 12, 15, 18, 20, 5, 8, 9, 11, 14];
+// $eleves = [
+//     'cm1' => ['Jean','abdel'],
+//     'cm2' => ['Sophie','marie']
+// ];
+// foreach ($eleves as $classe => $listeEleves) {
+//     echo "la Classe : $classe\n";
+//     foreach ($listeEleves as $eleve) {
+//         echo "- $eleve\n";
+//     }
+// }
+// echo "---------------------\n";
+
+
+$debut = 8;
+$fin = 20;
+$hdemande = readline("Entrez une heure : ");
+if ($hdemande < $debut || $hdemande > $fin) {
+    echo "Désolé nous sommes fermés !";
+} else {
+    echo "Bienvenue !";
 }
-echo "---------------------\n";
