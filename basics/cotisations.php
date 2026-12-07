@@ -38,3 +38,4 @@ $salaire = (float)readline('Veuillez entrer le salaire ');
 $taux = (float)readline('Veuillez entrer le taux  ');
 
 echo cotisation($salaire, $taux, 7004);
+
