@@ -1,6 +1,11 @@
 <?php
-function bonjour ($nom) {
+function bonjour ($nom = null) {
+    if ($nom === null) {
+     return 'Bonjour !' ."\n";
+    }
     return 'Bonjour ' . $nom ."\n";
 }
-$salutation =bonjour('Jean');
-echo $salutation;
+$salutation  =  readline('Veuillez entrer votre nom : ');
+
+$message = bonjour($salutation);
+echo $message;
