@@ -25,11 +25,16 @@
 // echo "---------------------\n";
 
 
-$debut = 8;
-$fin = 20;
-$hdemande = readline("Entrez une heure : ");
-if ($hdemande < $debut || $hdemande > $fin) {
-    echo "Désolé nous sommes fermés !";
-} else {
-    echo "Bienvenue !";
-}
+// $debut = 8;
+// $fin = 20;
+// $hdemande = readline("Entrez une heure : ");
+// if ($hdemande < $debut || $hdemande > $fin) {
+//     echo "Désolé nous sommes fermés !";
+// } else {
+//     echo "Bienvenue !";
+// }
+
+$notes = [10, 12, 15, 18, 20, 5, 8, 9, 11, 14];
+$sum = array_sum($notes);
+$count = count($notes);
+echo " vous avez " . round ($sum / $count, 2) . " de moyenne  !";
